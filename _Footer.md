@@ -54,6 +54,7 @@
    - 관련: 해당 커밋에 관련된 이슈가 있을 때 사용
    - 참고: 참고할 이슈가 있을 때 사용
 
-TODO
+### TODO
+   - emoji
    - Continuous build status
    - Version 관리
