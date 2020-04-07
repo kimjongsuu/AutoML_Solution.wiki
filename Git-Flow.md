@@ -21,4 +21,4 @@ Git-flow에는 5가지 종류의 브랜치가 존재합니다. 항상 유지되�
 
 출처:
 - https://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html
-- https://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html
+- https://k39335.tistory.com/82
