@@ -6,13 +6,13 @@ Welcome to the AutoML_Solution wiki!
 
 
 ### 2. Coding convention and project template
-[[Python coding convention with TensorFlow|Python coding convention with TensorFlow]] <br>
+> [[Python coding convention with TensorFlow|Python coding convention with TensorFlow]] <br>
 
 ### 3. Features
-[[Docker Controller|docker-controller]] <br>
-[[MLOps|MLOps]] <br>
+> [[Docker Controller|docker-controller]] <br>
+> [[MLOps|MLOps]] <br>
 
 
-
+### Etc.
 coding pretty show
 > https://carbon.now.sh/
