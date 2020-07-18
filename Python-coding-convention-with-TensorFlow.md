@@ -11,22 +11,6 @@ A simple and well designed structure is essential for any Deep Learning project,
 The main idea is that there's much stuff you do every time you start your tensorflow project, so wrapping all this shared stuff will help you to change just the core idea every time you start a new tensorflow project.
 
 **So, here's a simple tensorflow template that help you get into your main project faster anAd just focus on your core (Model, Training, ...etc)**
-# Table Of Contents
-
--  [In a Nutshell](#in-a-nutshell)
--  [In Details](#in-details)
-    -  [Project architecture](#project-architecture)
-    -  [Folder structure](#folder-structure)
-    -  [ Main Components](#main-components)
-        -  [Models](#models)
-        -  [Trainer](#trainer)
-        -  [Data Loader](#data-loader)
-        -  [Logger](#logger)
-        -  [Configuration](#configuration)
-        -  [Main](#main)
- -  [Future Work](#future-work)
- -  [Contributing](#contributing)
- -  [Acknowledgments](#acknowledgments)
 
 # In a Nutshell   
 In a nutshell here's how to use this template, so **for example** assume you want to implement VGG model so you should do the following:
