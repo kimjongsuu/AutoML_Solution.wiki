@@ -103,17 +103,6 @@ In a nutshell here's how to use this template, so **for example** assume you wan
 
 
 # In Details
-
-Project architecture 
---------------
-
-<div align="center">
-
-<img align="center" hight="600" width="600" src="https://github.com/Mrgemy95/Tensorflow-Project-Templete/blob/master/figures/diagram.png?raw=true">
-
-</div>
-
-
 Folder structure
 --------------
 
@@ -203,8 +192,6 @@ Here's how it looks after you start training:
 
 You can also link your Github repository to your comet.ml project for full version control. 
 [Here's a live page showing the example from this repo](https://www.comet.ml/gidim/tensorflow-project-template/caba580d8d1547ccaed982693a645507/chart)
-
-
 
 ### Configuration
 I use Json as configuration method and then parse it, so write all configs you want then parse it using "utils/config/process_config" and pass this configuration object to all other objects.
