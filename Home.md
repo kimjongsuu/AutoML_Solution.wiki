@@ -5,9 +5,12 @@ Welcome to the AutoML_Solution wiki!
 > [[커밋 컨벤션|커밋-컨벤션]] <br>
 
 
-### 2. 
+### 2. Coding convention and project template
+[[Python coding convention with TensorFlow|Python coding convention with TensorFlow]] <br>
+
+### 3. Features
 [[Docker Controller|docker-controller]] <br>
-[[MLOps|MLOps]]
+[[MLOps|MLOps]] <br>
 
 
 
