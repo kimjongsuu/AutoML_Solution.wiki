@@ -42,7 +42,7 @@ Folder structure
 
 ```
 
-### Model
+### 2. Model
 - #### **Base model**
     
     Base model is an abstract class that must be Inherited by any model you create, the idea behind this is that there's much shared stuff between all models.
@@ -60,7 +60,7 @@ Folder structure
     - override "init_save" where you create a tensorflow saver to use it to save and load checkpoint
     - call the "build_model" and "init_saver" in the initializer.
 
-### Trainer
+### 3. Trainer
 - #### **Base trainer**
     Base trainer is an abstract class that just wrap the training process.
     
@@ -68,7 +68,7 @@ Folder structure
      Here's what you should implement in your trainer.
     1. Create your trainer class and inherit the base_trainer class.
     2. override these two functions "train_step", "train_epoch" where you implement the training process of each step and each epoch.
-### Data Loader
+### 4. Data Loader
 This class is responsible for all data handling and processing and provide an easy interface that can be used by the trainer.
 ### Logger
 This class is responsible for the tensorboard summary, in your trainer create a dictionary of all tensorflow variables you want to summarize then pass this dictionary to logger.summarize().
