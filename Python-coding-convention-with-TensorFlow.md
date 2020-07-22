@@ -1,11 +1,12 @@
-# Coding convention
+## Coding convention
 ### 1. Python
 > 코딩 스타일은 [PEP 8 Python](https://www.python.org/dev/peps/pep-0008/)과 [Google Python](https://github.com/google/styleguide/blob/gh-pages/pyguide.md)을 따른다. <br>
 > [pylint](https://www.pylint.org/)을 이용하여 프로젝트가 코딩 스타일을 따르고 있는지 할 수 있다. <br>
 > [.vimrc](https://github.com/google/styleguide/blob/gh-pages/google_python_style.vim)를 통해 Google의 스타일을 설정할 수 있다. or [yapf](https://github.com/google/yapf/)를 이용한다. <br>
 > https://www.tensorflow.org/community/contribute/code_style
 
-# Project template
+<br>
+## Project template
 ### 1. TensorFlow project template
 A simple and well designed structure is essential for any Deep Learning project, so after a lot of practice and contributing in tensorflow projects here's a tensorflow project template that combines   **simplcity**, **best practice for folder structure** and **good OOP design**.
 The main idea is that there's much stuff you do every time you start your tensorflow project, so wrapping all this shared stuff will help you to change just the core idea every time you start a new tensorflow project.
