@@ -77,6 +77,6 @@ This class is responsible for the tensorboard summary, in your trainer create a 
 > https://github.com/Mrgemy95/Tensorflow-Project-Template
 <br><br>
 
-### Keras model with TensorFlow
+## Keras model with TensorFlow
 > 3 ways to create a Keras model with TensorFlow 2.0 (Sequential, Functional, and Model Subclassing)
 > https://www.pyimagesearch.com/2019/10/28/3-ways-to-create-a-keras-model-with-tensorflow-2-0-sequential-functional-and-model-subclassing/
