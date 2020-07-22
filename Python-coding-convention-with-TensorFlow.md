@@ -12,8 +12,6 @@
 A simple and well designed structure is essential for any Deep Learning project, so after a lot of practice and contributing in tensorflow projects here's a tensorflow project template that combines   **simplcity**, **best practice for folder structure** and **good OOP design**.
 The main idea is that there's much stuff you do every time you start your tensorflow project, so wrapping all this shared stuff will help you to change just the core idea every time you start a new tensorflow project.
 
-**So, here's a simple tensorflow template that help you get into your main project faster and just focus on your core (Model, Training, ...etc)**
-
 
 Folder structure
 --------------
@@ -44,10 +42,7 @@ Folder structure
 
 ```
 
-
-## Main Components
-
-### Models
+### 2. Description
 --------------
 - #### **Base model**
     
@@ -105,15 +100,6 @@ Here's how it looks after you start training:
 You can also link your Github repository to your comet.ml project for full version control. 
 [Here's a live page showing the example from this repo](https://www.comet.ml/gidim/tensorflow-project-template/caba580d8d1547ccaed982693a645507/chart)
 
-### Configuration
-I use Json as configuration method and then parse it, so write all configs you want then parse it using "utils/config/process_config" and pass this configuration object to all other objects.
-### Main
-Here's where you combine all previous part.
-1. Parse the config file.
-2. Create a tensorflow session.
-2. Create an instance of "Model", "Data_Generator" and "Logger" and parse the config to all of them.
-3. Create an instance of "Trainer" and pass all previous objects to it.
-4. Now you can train your model by calling "Trainer.train()"
 
 <br><br>
 > https://github.com/Mrgemy95/Tensorflow-Project-Template
