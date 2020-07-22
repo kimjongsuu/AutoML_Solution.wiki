@@ -12,8 +12,6 @@ The main idea is that there's much stuff you do every time you start your tensor
 
 **So, here's a simple tensorflow template that help you get into your main project faster and just focus on your core (Model, Training, ...etc)**
 
-**You will find a template file and a simple example in the model and trainer folder that shows you how to try your first model simply.**
-
 
 Folder structure
 --------------
