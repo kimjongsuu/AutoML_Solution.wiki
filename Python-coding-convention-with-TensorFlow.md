@@ -70,7 +70,7 @@ Folder structure
     2. override these two functions "train_step", "train_epoch" where you implement the training process of each step and each epoch.
 ### Data Loader
 This class is responsible for all data handling and processing and provide an easy interface that can be used by the trainer.
-### 5. Logger
+### Logger
 This class is responsible for the tensorboard summary, in your trainer create a dictionary of all tensorflow variables you want to summarize then pass this dictionary to logger.summarize().
 
 <br>
