@@ -1,5 +1,5 @@
-## Coding convention
-### 1. Python
+##1. Coding convention
+### Python
 > 코딩 스타일은 [PEP 8 Python](https://www.python.org/dev/peps/pep-0008/)과 [Google Python](https://github.com/google/styleguide/blob/gh-pages/pyguide.md)을 따른다. <br>
 > [pylint](https://www.pylint.org/)을 이용하여 프로젝트가 코딩 스타일을 따르고 있는지 할 수 있다. <br>
 > [.vimrc](https://github.com/google/styleguide/blob/gh-pages/google_python_style.vim)를 통해 Google의 스타일을 설정할 수 있다. or [yapf](https://github.com/google/yapf/)를 이용한다. <br>
@@ -7,8 +7,8 @@
 
 <br>
 
-## Project template
-### 1. TensorFlow project template
+##2. Project template
+### TensorFlow project template
 A simple and well designed structure is essential for any Deep Learning project, so after a lot of practice and contributing in tensorflow projects here's a tensorflow project template that combines   **simplcity**, **best practice for folder structure** and **good OOP design**.
 The main idea is that there's much stuff you do every time you start your tensorflow project, so wrapping all this shared stuff will help you to change just the core idea every time you start a new tensorflow project.
 
@@ -42,7 +42,7 @@ Folder structure
 
 ```
 
-### 2. Model
+### Model
 - #### **Base model**
     
     Base model is an abstract class that must be Inherited by any model you create, the idea behind this is that there's much shared stuff between all models.
@@ -60,7 +60,7 @@ Folder structure
     - override "init_save" where you create a tensorflow saver to use it to save and load checkpoint
     - call the "build_model" and "init_saver" in the initializer.
 
-### 3. Trainer
+### Trainer
 - #### **Base trainer**
     Base trainer is an abstract class that just wrap the training process.
     
@@ -68,7 +68,7 @@ Folder structure
      Here's what you should implement in your trainer.
     1. Create your trainer class and inherit the base_trainer class.
     2. override these two functions "train_step", "train_epoch" where you implement the training process of each step and each epoch.
-### 4. Data Loader
+### Data Loader
 This class is responsible for all data handling and processing and provide an easy interface that can be used by the trainer.
 ### 5. Logger
 This class is responsible for the tensorboard summary, in your trainer create a dictionary of all tensorflow variables you want to summarize then pass this dictionary to logger.summarize().
@@ -79,6 +79,6 @@ This class is responsible for the tensorboard summary, in your trainer create a 
 
 <br><br>
 
-## Keras model with TensorFlow
+## 3. Keras model with TensorFlow
 > 3 ways to create a Keras model with TensorFlow 2.0 (Sequential, Functional, and Model Subclassing)
 > https://www.pyimagesearch.com/2019/10/28/3-ways-to-create-a-keras-model-with-tensorflow-2-0-sequential-functional-and-model-subclassing/
