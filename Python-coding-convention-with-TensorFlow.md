@@ -13,9 +13,7 @@ A simple and well designed structure is essential for any Deep Learning project,
 The main idea is that there's much stuff you do every time you start your tensorflow project, so wrapping all this shared stuff will help you to change just the core idea every time you start a new tensorflow project.
 
 
-Folder structure
---------------
-
+### Folder structure
 ```
 ├──  base
 │   ├── base_model.py   - this file contains the abstract class of the model.
