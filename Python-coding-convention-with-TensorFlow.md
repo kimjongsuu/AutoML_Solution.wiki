@@ -1,4 +1,4 @@
-##1. Coding convention
+## 1. Coding convention
 ### Python
 > 코딩 스타일은 [PEP 8 Python](https://www.python.org/dev/peps/pep-0008/)과 [Google Python](https://github.com/google/styleguide/blob/gh-pages/pyguide.md)을 따른다. <br>
 > [pylint](https://www.pylint.org/)을 이용하여 프로젝트가 코딩 스타일을 따르고 있는지 할 수 있다. <br>
