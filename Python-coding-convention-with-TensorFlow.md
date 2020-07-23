@@ -71,10 +71,10 @@ This class is responsible for all data handling and processing and provide an ea
 ### Logger
 This class is responsible for the tensorboard summary, in your trainer create a dictionary of all tensorflow variables you want to summarize then pass this dictionary to logger.summarize().
 
-> https://github.com/Mrgemy95/Tensorflow-Project-Template
+> [TensorFlow project template](https://github.com/Mrgemy95/Tensorflow-Project-Template)
 
 <br><br>
 
 ## 3. Keras model with TensorFlow
 > 3 ways to create a Keras model with TensorFlow 2.0 (Sequential, Functional, and Model Subclassing)
-> https://www.pyimagesearch.com/2019/10/28/3-ways-to-create-a-keras-model-with-tensorflow-2-0-sequential-functional-and-model-subclassing/
+> [Keras model](https://www.pyimagesearch.com/2019/10/28/3-ways-to-create-a-keras-model-with-tensorflow-2-0-sequential-functional-and-model-subclassing/)
